@@ -2,6 +2,13 @@
 
 All notable changes to NFL Blitz 2027. Format follows [Keep a Changelog](https://keepachangelog.com/).
 
+## [1.0.2] - 2026-12-07
+
+Build 1008a. Six code words changed; all other content is identical to 1.0.1.
+
+### Fixed
+- Freeze after entering a name for record keeping and confirming a team (reported on the Arcade Controls thread). The division-group table used to pick a named player's CPU opponent was relocated when the Texans were added, and three loops still read its end marker from the old address, running off the end of the table. The same stale reference in the Grand Champion lookup and the stats page is fixed as well.
+
 ## [1.0.1] - 2026-10-21
 
 Build 1007a. The game content is identical to 1.0.0; only the CHD header and the patcher change.

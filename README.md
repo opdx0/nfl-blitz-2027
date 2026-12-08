@@ -15,7 +15,7 @@ MAME set blitz2k, *NFL Blitz 2000 Gold Edition (ver 1.2, Sep 22 1999)*:
 
 Only the CHD changes; keep your blitz2k.zip as is. Check yours with `chdman info -i blitz2k.chd` (the SHA1 line) and `mame -verifyroms blitz2k`. This repository holds the patcher and the tooling that builds the downloads.
 
-Current release: **v1.0.1** (build 1007a)
+Current release: **v1.0.2** (build 1008a)
 
 ## What's new since the original game
 - **32 teams.** The Houston Texans join with their own roster, ratings, helmets, uniforms, end zone, wordmark and announcer bank.
@@ -48,7 +48,7 @@ Takes 2 to 10 minutes depending on your system and needs about 13 GB of temporar
 3. Wait for **PASS**. The patch folder now holds the patched blitz2k.chd and your untouched original as blitz2k.chd.original (keep it; you need it for future versions). Copy the new blitz2k.chd into your MAME rompath's blitz2k folder, next to your unmodified blitz2k.zip, replacing the old one.
 4. Delete any old diff file for the game (see Notes), then launch: `mame blitz2k` from a command line, or pick NFL Blitz 2000 Gold from the MAME menu. No checksum notice appears; the patcher marks the disk so MAME and frontends treat it as the original.
 
-Expected result: CHD Data SHA1 `f2a61cacd8552beb2df94b20a262f27234c78ebe` (file MD5 `3a251f8604947e989cae846a541980ef`).
+Expected result: CHD Data SHA1 `e0936efb1d175a051c4c1d20570ee4a27676a042` (file MD5 `26e1f9d14bb00e902535f659bcedd4d9`).
 
 A successful run ends like this:
 
