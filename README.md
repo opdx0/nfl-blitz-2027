@@ -76,3 +76,7 @@ Needs go, zip and (on macOS) lipo. The patch (blitz2027.bpz) and the vendored ch
 - The patch file, artwork and audio are **not** covered by that licence: personal, non-commercial use only, see [DATA_NOTICE.md](DATA_NOTICE.md).
 - Bundled chdman is unmodified MAME 0.289 (GPL v2+), see [vendor](vendor/README.md).
 - NFL Blitz and the NFL marks are trademarks of their owners; this is a fan project and distributes no copyrighted game content. Announcer voice generated with ElevenLabs.
+
+## Thanks
+- [DarthMarino](https://www.youtube.com/channel/UCibC5WFU5jQpb1-WBvm5ibg) for the first full-game video of NFL Blitz 2027 and the bug report that led to v1.0.2.
+- The NFL Blitz Fans community, whose earlier roster-editing work was the inspiration for this project.
